@@ -1,38 +1,36 @@
 # USA Clock
 
-A GNOME Shell desktop widget that shows the current time across US time zones.
-Each city gets an analog clock face (light by day, dark by night), the day
-(Today / Yesterday / Tomorrow) with the offset from your local time, and the
-digital time.
+Виджет для рабочего стола GNOME Shell, который показывает текущее время в часовых поясах США.
+У каждого города свой аналоговый циферблат (светлый днём, тёмный ночью), подпись
+«Сегодня / Вчера / Завтра» со сдвигом от твоего времени и крупное цифровое время.
 
-The widget sits on the desktop layer, pinned to the top-right corner of the
-primary monitor. It ignores clicks, so it never gets in the way.
+Виджет лежит на слое рабочего стола, закреплён в правом верхнем углу основного монитора
+и не реагирует на клики, так что не мешает.
 
-## Cities
+## Города
 
-New York, Chicago, Denver, Phoenix, Los Angeles, Anchorage, Honolulu.
+Нью-Йорк, Чикаго, Денвер, Финикс, Лос-Анджелес, Анкоридж, Гонолулу.
 
-## Install
+## Установка
 
-Requires GNOME Shell 51.
+Нужен GNOME Shell 51.
 
 ```sh
 git clone https://github.com/sinitsyn228/gnome-usa-clock \
   ~/.local/share/gnome-shell/extensions/usa-clock@local
 ```
 
-Log out and back in (required on Wayland), then:
+Перелогинься (на Wayland это обязательно), затем:
 
 ```sh
 gnome-extensions enable usa-clock@local
 ```
 
-## Customize
+## Настройка
 
-Cities live in the `ZONES` list at the top of `extension.js`; colors, fonts and
-sizes are in `stylesheet.css`. Margin from the screen edge is the `MARGIN`
-constant.
+Список городов лежит в `ZONES` в начале `extension.js`. Цвета, шрифты и размеры
+меняются в `stylesheet.css`. Отступ от края экрана задаёт константа `MARGIN`.
 
-## License
+## Лицензия
 
 MIT
