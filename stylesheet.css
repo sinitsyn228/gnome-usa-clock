@@ -1,0 +1,13 @@
+.usa-clock-card {
+    background-color: rgba(28, 28, 30, 0.92);
+    border-radius: 20px;
+    padding: 8px 20px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    min-width: 460px;
+    color: #ffffff;
+}
+.usa-clock-row { padding: 10px 0; spacing: 14px; }
+.usa-clock-sep { height: 1px; background-color: rgba(255, 255, 255, 0.08); }
+.usa-clock-name { font-size: 17px; font-weight: 600; color: #ffffff; }
+.usa-clock-sub { font-size: 13px; color: rgba(235, 235, 245, 0.6); }
+.usa-clock-time { font-size: 30px; font-weight: 500; color: #ffffff; font-feature-settings: "tnum"; }
